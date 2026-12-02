@@ -1,6 +1,6 @@
 # Python Fundamentals
 
-**Status: Learning project — starter, not completed.**
+**Status: Learning in progress — Lesson 1 completed.**
 
 ## Objective
 Practice variables, loops, functions and lists.
@@ -29,3 +29,22 @@ To be completed after running and extending the project.
 
 ## What I learned
 Add your own reflections here.
+
+## Lesson progress
+
+**Progress: 1 of 10 lessons completed (10%).**
+
+| Lesson | Status | Assignment |
+|---|---|---|
+| 1. Variables and data types | Completed | [Personal Profile Generator](lessons/01_variables_and_data_types.py) — 10/10; quiz 5/5 |
+| 2. Mathematical operations | Next | Pending |
+| 3. Strings and user input | Pending | — |
+| 4. Conditional statements | Pending | — |
+| 5. Lists and dictionaries | Pending | — |
+| 6. Loops | Pending | — |
+| 7. Functions | Pending | — |
+| 8. Error handling | Pending | — |
+| 9. Reading and writing files | Pending | — |
+| 10. Independent Python project | Pending | — |
+
+Lesson scores are from AI-assisted learning assessments.
